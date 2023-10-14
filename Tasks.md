@@ -4,14 +4,14 @@
 
 As a new user of the chemistry experiment app, you can add new experiments from your device and save them for later. It allows you to continue as many of the examinations as you would like.
 
-## Prerequisites
+###  Prerequisites
 
 * A basic understanding of concepts and terms in chemistry.
 * Knowledge of safety procedures and practices in laboratories.
 * Understanding of how to handle chemicals safely.
 
 
-## Steps
+### Steps
 
 1. Open the app and navigate to the home page or the section on experiments
 1. Click on the button (file) to show the menu 
@@ -24,10 +24,10 @@ As a new user of the chemistry experiment app, you can add new experiments from 
 1. Include any safety precautions or warnings that users should be aware of while performing the experiment.
 1. Save and publish the experiment so that it becomes accessible to other users of the app.
 
-## Result
+#### Result
 The experience will be added and saved in the section on experiments. You can go back to the experience at any time
 
-## Example
+### Example
 You want to add a new Experiment name "water experiment" :
 
 1. Click on the button (file) to show the menu 
