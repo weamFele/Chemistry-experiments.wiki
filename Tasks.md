@@ -1,6 +1,6 @@
 # 2. How to add an experiment
 
-###  Summary
+### Summary
 
 As a new user of the chemistry experiment app, you can add new experiments from your device and save them for later. It allows you to continue as many of the examinations as you would like.
 
@@ -24,7 +24,7 @@ As a new user of the chemistry experiment app, you can add new experiments from 
 1. Include any safety precautions or warnings that users should be aware of while performing the experiment.
 1. Save and publish the experiment so that it becomes accessible to other users of the app.
 
-#### Result
+### Result
 The experience will be added and saved in the section on experiments. You can go back to the experience at any time
 
 ### Example
