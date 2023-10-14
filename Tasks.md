@@ -1,6 +1,6 @@
 # 2. How to add an experiment
 
-## Summary
+###  Summary
 
 As a new user of the chemistry experiment app, you can add new experiments from your device and save them for later. It allows you to continue as many of the examinations as you would like.
 
