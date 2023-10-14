@@ -45,3 +45,4 @@ You want to add a new Experiment name "water experiment" :
 4. Choose the tools and select elements, then test the Experiment and save it.
 
 
+# How to delete the Experiment 
