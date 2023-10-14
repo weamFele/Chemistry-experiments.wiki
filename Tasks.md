@@ -47,3 +47,8 @@ You want to add a new Experiment name "water experiment" :
 
 # 3. How to delete the Experiment 
 
+<img src= "https://github.com/weamFele/Chemistry-experiments/blob/main/WhatsApp%20Image%202023-10-14%20at%209.31.10%20AM.jpeg" width = "150" height="250">
+
+<img src= "https://github.com/weamFele/Chemistry-experiments/blob/main/WhatsApp%20Image%202023-10-14%20at%209.31.10%20AM.jpeg" width = "150" height="250"> 
+
+<img src= "https://github.com/weamFele/Chemistry-experiments/blob/main/WhatsApp%20Image%202023-10-14%20at%209.31.10%20AM.jpeg" width = "150" height="250">
