@@ -200,7 +200,9 @@ You want to upload a new Experiment name "water experiment" :
   or content you are looking for. 
 ###  Prerequisites
   You need to create an account first to be able to use the feature
-  
+
+  [Click How to login in your account](https://github.com/weamFele/Chemistry-experiments/wiki/Tasks#1-how-to-login-in-your-account)
+
 ### Steps
   1- Open the app
 
