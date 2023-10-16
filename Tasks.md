@@ -203,7 +203,7 @@ You want to upload a new Experiment name "water experiment" :
 ### Steps
   1- Open the app
 
-  2- Click at the top of the page in the rectangle labeled Search
+  2- Click at the top of the page in the rectangle labeled " Search "
 
   3- Please type the topic you would like to search for 
 
