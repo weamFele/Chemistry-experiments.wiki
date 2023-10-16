@@ -189,4 +189,19 @@ You want to upload a new Experiment name "water experiment" :
 
 3. Click upload
 
-4.Click on water experiment 
+4.Click on water experiment
+
+ 
+
+# 6-How to search for experiment
+
+### Summary
+  The search feature in allows users to input their queries and receive instant results. By utilizing this feature, you can easily find the information 
+  or content you are looking for. 
+###  Prerequisites
+
+### Steps
+
+### Result
+
+### Example
