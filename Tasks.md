@@ -1,4 +1,4 @@
-# 1-How to login in your account 
+# 1. How to login in your account 
 
 ### Summary
 To utilize the platform's features and services, you need to either create a new account (SIGN UP)or (SIGN IN) if you already have one.
@@ -16,29 +16,29 @@ To utilize the platform's features and services, you need to either create a new
  * PASSWORD
 
 ### Steps
- 1 Open the app
+ 1. Open the app
 
- 2 On the first page, you will see two fields
+ 2. On the first page, you will see two fields
 
     * SIGN UP 
 
     * SIGN IN
- 3 If you have an account, click SIGN IN
+ 3. If you have an account, click SIGN IN
 
     You just have to enter ID and PASSWORD 
 
- 4 If you don't have one,  click SIGN UP
+ 4. If you don't have one,  click SIGN UP
     enter:
     
-    1- Choose your level STUDENT or FACULTY MEMBER
+    1. Choose your level STUDENT or FACULTY MEMBER
     
-    2- Enter your name 
+    2. Enter your name 
    
-    3- Enter your ID
+    3. Enter your ID
 
-    4- Enter the university email
+    4. Enter the university email
 
-    5- Create a new password
+    5. Create a new password
 
 
 
@@ -183,17 +183,17 @@ The experience will load on your device
 
 You want to upload a new Experiment name "water experiment" :
 
- 1. Click update
+1. Click update
 
 2. Click update
 
 3. Click upload
 
-4.Click on water experiment
+4. Click on water experiment
 
  
 
-# 6-How to search for experiment
+# 6. How to search for experiment
 
 ### Summary
   The search feature in allows users to input their queries and receive instant results. By utilizing this feature, you can easily find the information 
@@ -204,13 +204,13 @@ You want to upload a new Experiment name "water experiment" :
   [Click How to login in your account](https://github.com/weamFele/Chemistry-experiments/wiki/Tasks#1-how-to-login-in-your-account)
 
 ### Steps
-  1- Open the app
+  1. Open the app
 
-  2- Click at the top of the page in the rectangle labeled "Search"
+  2. Click at the top of the page in the rectangle labeled "Search"
 
-  3- Please type the topic you would like to search for 
+  3. Please type the topic you would like to search for 
 
-  4- Click Enter
+  4. Click Enter
   
 ### Result
   The page or feature you were looking for will appear in front of you
