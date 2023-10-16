@@ -177,7 +177,16 @@ This page will show you how to upload the experiment and save it or send it
 
 ### Result
 
+The experience will load on your device
+
 ### Example
 
+You want to upload a new Experiment name "water experiment" :
 
- 
+ 1. Click update
+
+2. Click update
+
+3. Click upload
+
+4.Click on water experiment 
