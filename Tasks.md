@@ -199,7 +199,8 @@ You want to upload a new Experiment name "water experiment" :
   The search feature in allows users to input their queries and receive instant results. By utilizing this feature, you can easily find the information 
   or content you are looking for. 
 ###  Prerequisites
-
+  You need to create an account first to be able to use the feature
+  
 ### Steps
   1- Open the app
 
