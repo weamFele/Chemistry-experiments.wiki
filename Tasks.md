@@ -1,7 +1,7 @@
 # 1-How to login in your account 
 
 ### Summary
-To utilize the platform's features and services, you need to either create a new account (SIGN UP)or SIGN IN if you already have one.
+To utilize the platform's features and services, you need to either create a new account (SIGN UP)or (SIGN IN) if you already have one.
 
 ### Prerequisites
 
