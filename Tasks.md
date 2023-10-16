@@ -30,15 +30,15 @@ To utilize the platform's features and services, you need to either create a new
  4. If you don't have one,  click SIGN UP
     enter:
     
-    1. Choose your level STUDENT or FACULTY MEMBER
+    1 Choose your level STUDENT or FACULTY MEMBER
     
-    2. Enter your name 
+    2 Enter your name 
    
-    3. Enter your ID
+    3 Enter your ID
 
-    4. Enter the university email
+    4 Enter the university email
 
-    5. Create a new password
+    5 Create a new password
 
 
 
