@@ -1,4 +1,4 @@
-# 1. How to login in your account 
+# 1. How to Log in your account 
 
 ### Summary
 To utilize the platform's features and services, you need to either create a new account (SIGN UP)or (SIGN IN) if you already have one.
@@ -49,11 +49,7 @@ To utilize the platform's features and services, you need to either create a new
  Example of filling out your information
 
 
-
-
-
-
-
+***
 
 
 # 2. How to add an experiment
@@ -103,6 +99,10 @@ You want to add a new Experiment name "water experiment" :
 4. Choose the tools and select elements, then test the Experiment and save it.
 
 
+
+***
+
+
 # 3. How to delete the Experiment 
 
 ### Summary
@@ -137,12 +137,14 @@ This page will show you how to delete the experiment
  
 
 ### Example
-You want to delete Experiment name "water experiment" :
+You want to delete the Experiment name "water experiment" :
 1.
 2.
 3.
 4.
 
+
+***
 
 # 4. How to upload the experiment
 
@@ -165,7 +167,7 @@ This page will show you how to upload the experiment and save it or send it
 
 
 
-3. Click upload
+3. Click Upload
 
 <img src= "https://github.com/weamFele/Chemistry-experiments/blob/main/WhatsApp%20Image%202023-10-14%20at%207.27.07%20PM%20(1).jpeg" width = "150" height="250">   
 
@@ -181,22 +183,24 @@ The experience will load on your device
 
 ### Example
 
-You want to upload a new Experiment name "water experiment" :
+You want to upload a new Experiment named "water experiment" :
 
 1. Click update
 
 2. Click update
 
-3. Click upload
+3. Click Upload
 
 4. Click on water experiment
 
  
+***
 
-# 6. How to search for experiment
+
+# 6. How to search for an experiment
 
 ### Summary
-  The search feature in allows users to input their queries and receive instant results. By utilizing this feature, you can easily find the information 
+  The search feature allows users to input their queries and receive instant results. By utilizing this feature, you can easily find the information 
   or content you are looking for. 
 ###  Prerequisites
   You need to create an account first to be able to use the feature
