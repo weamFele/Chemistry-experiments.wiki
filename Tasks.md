@@ -191,9 +191,11 @@ You want to upload a new Experiment named "water experiment" :
 
 3. Click Upload
 
-4. Click on water experiment
+4.Click folder
 
- 
+5. Click on water experiment
+
+ 6. Choose Send or edit then save
 ***
 
 
