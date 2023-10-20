@@ -1,36 +1,27 @@
 
-### Summary
+# Summary
 
 This page will show you how to upload the experiment and save it or send it.
 
 
-###  Prerequisites
+# Prerequisites
 
  
-### Steps
+# Steps
 
+1. Go to the home page
 
-1.  Go to the home page
-
-2.  Click UPLODE
-
- <img src= "https://github.com/weamFele/Chemistry-experiments/blob/main/WhatsApp%20Image%202023-10-14%20at%209.31.10%20AM.jpeg" width = "150" height="250"> 
+2. Click **UPLOAD**
 
 3. Choose Send or edit then save
-<img src= "https://github.com/weamFele/Chemistry-experiments/blob/main/WhatsApp%20Image%202023-10-14%20at%207.27.07%20PM%20(2).jpeg" width = "150" height="250"> 
 
 
 
-### Result
+# Result
 
 The experience will load on your device
 
-### Example
+# Example
 
-You want to upload a Experiment named "water experiment" :
-
-1. Click Upload
-
-2. Click on water experiment
-
-3. Choose Send or edit then save
+> <img src= "https://github.com/weamFele/Chemistry-experiments/assets/119811267/193668f2-486e-43cc-a0bd-41c0d88c16cb" width = "250" height="350"> 
+Through these steps, Upload the experiment.
