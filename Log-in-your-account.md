@@ -1,7 +1,7 @@
 
-# How to Log in your account
 
 ### Summary
+
 To utilize the platform's features and services, you need to either create a new account (SIGN UP)or (SIGN IN) if you already have one.
 
 ### Prerequisites
@@ -17,6 +17,7 @@ To utilize the platform's features and services, you need to either create a new
  * Password
 
 ### Steps
+
  1. Open the app
 
  2. On the first page, you will see two fields
@@ -44,9 +45,11 @@ To utilize the platform's features and services, you need to either create a new
 
 
 ### Result
+
  An account has been created with your name to identify you while using the application.
 
 ### Example
+
  Example of filling out your information
 
 
