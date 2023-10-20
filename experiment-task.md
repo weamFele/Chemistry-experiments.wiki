@@ -4,7 +4,7 @@ You can use these three primary tasks to create, change, or remove your experime
 
 ### Prerequisites
 
-To be sure of what kind of chemical you will deal with and for your safety, you may use [the periodic table](https://github.com/weamFele/Chemistry-experiments/wiki/Periodic-Task#periodic-table) and review [the safety rules](https://github.com/weamFele/Chemistry-experiments/wiki/Safety-Task#safetysecurity).
+To be sure of what kind of chemical you will deal with and for your safety, you may use [the periodic table](https://github.com/weamFele/Chemistry-experiments/wiki/Periodic-Task#periodic-table) and review [the safety rules](https://github.com/weamFele/Chemistry-experiments/wiki/Safety-Task#safetysecurity) as well as [ the chemical hazards ](https://github.com/weamFele/Chemistry-experiments/wiki/Hazard-Task#chemical-hazard).
 
 ### Steps 
 
