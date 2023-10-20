@@ -27,5 +27,3 @@ From the view feature, click **EXPERIMENTS**:
  
 <img src= "https://github.com/JouryDome/TechnicalWriterJoury/assets/120260063/bce1c89e-b830-4743-9ce9-bd9cdf0b36e8" width = "350" height="300">  
 
-___
-[Home]
