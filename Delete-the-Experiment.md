@@ -11,31 +11,34 @@ This page will show you how to delete the experiment.
 
 You can delete the experiments in two ways:
 
-### First way:
+## First way:
 
-1. Go to the home page
+1. Go to the **HOME** page.
 
-<img src= "https://github.com/weamFele/Chemistry-experiments/blob/main/WhatsApp%20Image%202023-10-14%20at%209.31.10%20AM.jpeg" width = "150" height="250">
+2. Click on **UPDATE**.
+
+3. Click on **DELETE**. 
 
 
-2. Click on update
+## Second way:
 
-<img src= "https://github.com/weamFele/Chemistry-experiments/blob/main/WhatsApp%20Image%202023-10-14%20at%209.31.10%20AM.jpeg" width = "150" height="250">
+1. Go to the **HOME** page.
 
-3. Click on delete 
+1. Click on **VIEW**.
 
-<img src= "https://github.com/weamFele/Chemistry-experiments/blob/main/WhatsApp%20Image%202023-10-14%20at%207.27.05%20PM.jpeg" width = "150" height="250">
+1. Click on **EXPERIMENTS**.
 
-### Second way:
-1. Go to the HOME page.
-1. Click on VIEW.
+1. Click on **DELETE**. 
 
 
 # Result
+
  The experiment will be deleted from the app.
 
 
-
 # Example
+
+<img src= "https://github.com/weamFele/Chemistry-experiments/assets/119811267/7feb9da2-c7d8-41ef-9ac6-519915086560" width = "300" height="500">
+
 
 
