@@ -20,7 +20,7 @@
 
 ### Example
 
- You want to search the" periodic table " 
+ You want to search the" PERIODIC TABLE " 
 
  1. Click SEARCH
 
