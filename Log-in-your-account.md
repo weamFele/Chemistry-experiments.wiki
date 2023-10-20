@@ -50,4 +50,4 @@ To utilize the platform's features and services, you need to either create a new
  Example of filling out your information
 
 
-[<img src=IMG_2437 - Shortcut// width="300" height="250"/>]()
+
