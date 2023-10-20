@@ -6,7 +6,7 @@ To utilize the platform's features and services, you need to either create a new
 
 ### Prerequisites
 
- * The level
+ * STUDENT or FACULTY MEMBER
 
  * NAME
 
@@ -31,7 +31,7 @@ To utilize the platform's features and services, you need to either create a new
 
  4. If you don't have one,  click SIGN UP :
     
-    * Choose your level STUDENT or FACULTY MEMBER
+    * Choose between STUDENT or FACULTY MEMBER
     
     *  Enter your name 
    
