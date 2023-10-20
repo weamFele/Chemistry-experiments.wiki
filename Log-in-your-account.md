@@ -2,7 +2,7 @@
 
 # Summary
 
-To utilize the platform's features and services, you need to either create a new account (SIGN UP)or (SIGN IN) if you already have one.
+To utilize the platform's features and services, you need to either create a new account (**SIGN UP**) or (**SIGN IN**) if you already have one.
 
 # Prerequisites
 
@@ -14,9 +14,9 @@ To utilize the platform's features and services, you need to either create a new
 
  2. On the first page, you will see two fields
 
-    * **SIGN UP** 
-
     * **SIGN IN**
+
+    * **SIGN UP** 
 
  3. If you have an account, click **SIGN IN** :
 
@@ -37,17 +37,18 @@ To utilize the platform's features and services, you need to either create a new
 
 
 # Result
-
- An account has been created with your name to identify you while using the application.
+ 
+* **When you choose (sign up)**: An account has been created with your name to identify you while using the application.
+* **When you choose (sign in):** You have been registered in your account.
 
 # Example
 
- Example of filling out your information
+* Follow the steps to sign up.
+> [](https://github.com/weamFele/Chemistry-experiments/assets/119811267/2a2bb8d4-857c-495f-905c-d71232381ca3)
 
-<video width="320" height="240" controls>
-  <source src="[video.mov](https://github.com/weamFele/Chemistry-experiments/assets/119811267/2a2bb8d4-857c-495f-905c-d71232381ca3)" type="video/mp4">
-</video>
 
+* Follow the steps to sign in.
+> [](https://github.com/weamFele/Chemistry-experiments/assets/119811267/c0bddc8e-01ff-47a8-a6ba-5e4415a2581f)
 
 
 
