@@ -25,5 +25,5 @@ From the view feature, click **PERIODIC TABLE**:
 
 # Example
 
-<img src= "https://github.com/weamFele/Chemistry-experiments/assets/120260063/c9914893-cca0-442e-86b6-1db8b7ff725a" width = "300" height="400"> 
+<img src= "https://github.com/weamFele/Chemistry-experiments/assets/120260063/c2b4c96b-b226-4f67-b0c1-fead8d8af520" width = "300" height="400"> 
 
