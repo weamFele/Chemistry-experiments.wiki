@@ -6,15 +6,15 @@ To utilize the platform's features and services, you need to either create a new
 
 ### Prerequisites
 
- * STUDENT or FACULTY MEMBER
+ * Student or faculty member
 
- * NAME
+ * Name
 
  * ID
 
- * UNIVERSITY EMAIL
+ * University email
 
- * PASSWORD
+ * Password
 
 ### Steps
  1. Open the app
