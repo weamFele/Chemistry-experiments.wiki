@@ -1,10 +1,9 @@
-# Chemical virtual lab 
 
-## Summary 
+# Summary 
  
 This application facilitates the experiments of Umm Al-Qura, in particular, experiments on harmful substances that cannot be provided at the University virtual lab simulation of the experiment. 
  
-## Details overview 
+# Details overview 
 
 This app allows you to : 
 * Have your own account.  
@@ -26,7 +25,7 @@ The features of the app:
 * contain Safety and security information. 
 * Has a list of Chemical hazards. 
  
-## Example 
+# Example 
  
 Here is an example of a list of Chemical Hazard 
 
