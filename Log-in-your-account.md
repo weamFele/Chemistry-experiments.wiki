@@ -44,7 +44,7 @@ To utilize the platform's features and services, you need to either create a new
 
 
 ### Result
- A file has been created with your name to identify you while using the application.
+ An account has been created with your name to identify you while using the application.
 
 ### Example
  Example of filling out your information
