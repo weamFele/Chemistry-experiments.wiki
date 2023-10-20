@@ -13,7 +13,7 @@ The periodic table is important because it is organised to provide a great deal 
   
 From the view feature, click **PERIODIC TABLE**:
 
-<img src= "https://github.com/JouryDome/TechnicalWriterJoury/assets/120260063/fbdb7ea8-f6f1-4c49-96af-005157a924ec" width = "350" height="300"> 
+<img src= "https://github.com/JouryDome/TechnicalWriterJoury/assets/120260063/fbdb7ea8-f6f1-4c49-96af-005157a924ec" width = "200" height="300"> 
 
 
 
@@ -25,5 +25,5 @@ From the view feature, click **PERIODIC TABLE**:
 
 # Example
 
-<img src= "https://github.com/weamFele/Chemistry-experiments/assets/120260063/c2b4c96b-b226-4f67-b0c1-fead8d8af520" width = "300" height="400"> 
+<img src= "https://github.com/weamFele/Chemistry-experiments/assets/120260063/c2b4c96b-b226-4f67-b0c1-fead8d8af520" width = "250" height="350"> 
 
