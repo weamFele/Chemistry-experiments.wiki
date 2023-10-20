@@ -25,4 +25,4 @@
 
 
 
-If you have any other questions, please do not hesitate to contact us.
+If you have any other questions, please do not hesitate to [contact us](https://github.com/weamFele/Chemistry-experiments/wiki/For-more-information#to-connect).
