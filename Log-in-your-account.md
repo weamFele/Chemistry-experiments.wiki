@@ -6,15 +6,7 @@ To utilize the platform's features and services, you need to either create a new
 
 ### Prerequisites
 
- * Student or faculty member
-
- * Name
-
- * ID
-
- * University email
-
- * Password
+ *You need to have either a student status or a faculty position in order to acquire a university email and your own ID.
 
 ### Steps
 
