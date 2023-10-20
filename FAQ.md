@@ -13,7 +13,7 @@
 
   **What does the application offer you?**
 
-  * Please find the link here.
+  *  [click here to see what the application allows you to do](https://github.com/weamFele/Chemistry-experiments/wiki/About-Chemical-virtual-lab#details-overview)
 
 
   **What language does the application support?**
