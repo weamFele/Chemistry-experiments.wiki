@@ -20,10 +20,5 @@ From the view feature, click **PERIODIC TABLE**:
 
 <img src= "https://github.com/JouryDome/TechnicalWriterJoury/assets/120260063/64551b7f-4d3f-4886-99d5-6298b0c5c70a" width = "200" height="300"> 
 
-### Example  
 
-smartart
 
-___
-
-[Home]
