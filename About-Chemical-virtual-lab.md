@@ -27,7 +27,7 @@ The features of the app:
  
 # Example 
  
-Here is an example of a list of Chemical Hazard 
+Here is an example of a list of **CHEMICAL HAZARD** :
 
 <img src= "https://github.com/weamFelemban/Chemistry-experiments/assets/119811267/e5337b89-dfc4-4c94-9d5f-946f69125d30" width = "300" height="400">
 
