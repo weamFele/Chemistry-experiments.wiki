@@ -30,5 +30,3 @@ From the view feature, click **CHEMICAL HAZARD**:
 
 <img src= "https://github.com/JouryDome/TechnicalWriterJoury/assets/120260063/b645a083-49dc-4a1c-a4fd-daa3a9ca38c0" width = "200" height="300">
 
-___
-[Home]
