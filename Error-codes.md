@@ -3,7 +3,7 @@
 
   ###  Your account has been locked
 
-  * The reason : due to multiple failed login attempts
+  * The reason : due to multiple failed login attempts.
 
   * The resolve : please contact support for assistance.
 
