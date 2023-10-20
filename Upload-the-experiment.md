@@ -27,16 +27,10 @@ The experience will load on your device
 
 ### Example
 
-You want to upload a new Experiment named "water experiment" :
+You want to upload a Experiment named "water experiment" :
 
-1. Click update
+1. Click Upload
 
-2. Click update
+2. Click on water experiment
 
-3. Click Upload
-
-4. Click folder
-
-5. Click on water experiment
-
-6. Choose Send or edit then save
+3. Choose Send or edit then save
