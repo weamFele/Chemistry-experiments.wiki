@@ -50,5 +50,10 @@ To utilize the platform's features and services, you need to either create a new
 * Follow the steps to sign in.
 > [](https://github.com/weamFele/Chemistry-experiments/assets/119811267/c0bddc8e-01ff-47a8-a6ba-5e4415a2581f)
 
-
+<div align="left">
+<a href="https://github.com/weamFele/Chemistry-experiments/assets/119811267/c0bddc8e-01ff-47a8-a6ba-5e4415a2581f>
+<img src="https://
+style="width:100%;">
+</a>
+</div>
 
