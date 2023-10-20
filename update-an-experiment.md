@@ -15,5 +15,3 @@ You must have created your experiment.
 <img src= "https://github.com/JouryDome/TechnicalWriterJoury/assets/120260063/92452fe6-063d-4331-97fc-ba4c179ff3e2" width = "200" height="300">
 
 
-___
-[Home]
