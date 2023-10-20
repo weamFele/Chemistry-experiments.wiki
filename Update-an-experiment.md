@@ -5,7 +5,7 @@ There are three tasks that will assist you after your experiment if you notice s
 # Prerequisites  
 
 * This step is only allowed for a faculty member.
-* You must have created your experiment.
+* It is required that you have already created your experiment.
 
 # Steps  
 
@@ -17,6 +17,6 @@ There are three tasks that will assist you after your experiment if you notice s
 
 # Result
 
-<img src= "https://github.com/JouryDome/TechnicalWriterJoury/assets/120260063/92452fe6-063d-4331-97fc-ba4c179ff3e2" width = "200" height="300">
-
+> <img src= "https://github.com/weamFele/Chemistry-experiments/assets/119811267/0b075593-58c7-47a5-87ea-57a01c695fac" width = "200" height="300">
+Through these steps, you Update an experiment.
 
