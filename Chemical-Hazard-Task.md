@@ -1,11 +1,8 @@
-## Chemical Hazard
+# Summary 
   
-### Summary   
 There are nine chemical hazards that are commonly found in the workplace.
 
-### prerequisites  
-
-
+# prerequisites  
 
 
 | 1 | Toxic: symbolises chemicals that, even at very low exposure, can cause irreversible changes or mutations to a person’s DNA, damage to health, or even fatality. |
@@ -19,14 +16,14 @@ There are nine chemical hazards that are commonly found in the workplace.
 | 8 | Emvironmental Hazard : It refers to chemicals that can cause lasting damage to the environment.  |
 | 9 | Corrosion: refers to chemicals that can cause severe skin burns and damage to tissue once contacted.  |   
 
-### Steps  
+# Steps  
 
 From the view feature, click **CHEMICAL HAZARD**:
 
 <img src= "https://github.com/JouryDome/TechnicalWriterJoury/assets/120260063/854fa591-4da0-45a5-97fa-b584d4e475d5" width = "200" height="300">
 
 
-### Result
+# Result
 
 <img src= "https://github.com/JouryDome/TechnicalWriterJoury/assets/120260063/b645a083-49dc-4a1c-a4fd-daa3a9ca38c0" width = "200" height="300">
 
