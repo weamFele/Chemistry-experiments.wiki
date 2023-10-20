@@ -1,7 +1,6 @@
 
 # Summary 
- 
-This application facilitates the experiments of Umm Al-Qura, in particular, experiments on harmful substances that cannot be provided at the University virtual lab simulation of the experiment. 
+This application is designed to facilitate experiments at Umm Al-Qura University, specifically experiments involving harmful substances that may not be readily available on campus. It provides a virtual lab simulation of the experiment, allowing students to safely conduct their experiments without the need for physical access to these substances.
  
 # Details overview 
 
