@@ -6,9 +6,8 @@ This page will show you how to upload the experiment and save it or send it.
 
 # Prerequisites
 
-* Registered account.
+* This step is only allowed for a student.
 * Check the size of your device
-* Reliable internet connection.
  
 # Steps
 
