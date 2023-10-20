@@ -1,46 +1,46 @@
 
 
-### Summary
+# Summary
 
 To utilize the platform's features and services, you need to either create a new account (SIGN UP)or (SIGN IN) if you already have one.
 
-### Prerequisites
+# Prerequisites
 
  *You need to have either a student status or a faculty position in order to acquire a university email and your own ID.
 
-### Steps
+# Steps
 
  1. Open the app
 
  2. On the first page, you will see two fields
 
-    * SIGN UP 
+    * **SIGN UP** 
 
-    * SIGN IN
+    * **SIGN IN**
 
- 3. If you have an account, click SIGN IN :
+ 3. If you have an account, click **SIGN IN** :
 
-    You just have to enter ID and PASSWORD 
+    You just have to enter **ID** and **PASSWORD**. 
 
- 4. If you don't have one,  click SIGN UP :
+ 4. If you don't have one, click **SIGN UP** :
     
-    * Choose between STUDENT or FACULTY MEMBER
+    * Choose between **STUDENT** or **FACULTY MEMBER**.
     
-    *  Enter your name 
+    *  Enter your **NAME**. 
    
-    *  Enter your ID
+    *  Enter your **ID**.
 
-    *  Enter the university email
+    *  Enter the **UNIVERSITY EMAIL**.
 
-    *  Create a new password
+    *  Create a new **PASSWORD**.
 
 
 
-### Result
+# Result
 
  An account has been created with your name to identify you while using the application.
 
-### Example
+# Example
 
  Example of filling out your information
 
