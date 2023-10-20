@@ -33,4 +33,4 @@ You want to upload a Experiment named "water experiment" :
 
 2. Click on water experiment
 
-3. Choose Send or edit then save
+3. Choose Send or edit 
