@@ -17,11 +17,11 @@ As a new user of the chemistry experiment app, you can add new experiments from 
 
 1. Click on the button (file) <img src= "https://github.com/weamFele/Chemistry-experiments/assets/119811267/c6d79c1a-eae8-4939-9dca-ef919808fd5b" width = "30" height="30"> to show the menu.
  
-1. Click on the option NEW EXPERIMENT.
+1. Click on the option **NEW EXPERIMENT**.
 
 1. A page will show you to the virtual lab.
 
-1. Choose the TOOLS and SELECT ELEMENTS, then test the experiment and save it.
+1. Choose the **TOOLS** and **SELECT ELEMENTS**, then test the experiment and save it.
 
 # Result
 
