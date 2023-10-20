@@ -5,3 +5,12 @@ This application facilitates the experiments of Umm Al-Qura, in particular, expe
 
 # Table of content
 
+|  Page       |  Number of page |
+|  ---        |  ---            |
+|  Login page |       1         |
+|  Home  page |       2         |
+|  Upload     |       3         |
+|  Updait Faculty |   4             |
+|  Experiments   |      5            |
+|  Periodic table   |       6           |
+|  Safety & security    |          7         |
