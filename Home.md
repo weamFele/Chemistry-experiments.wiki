@@ -14,3 +14,4 @@ This application facilitates the experiments of Umm Al-Qura, in particular, expe
 |  Experiments   |      5            |
 |  Periodic table   |       6           |
 |  Safety & security    |          7         |
+|  Chemical hazard     |          8          |
