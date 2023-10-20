@@ -3,8 +3,8 @@
 
   ###  Your account has been locked
 
-  * The reason : Due to multiple failed login attempts
+  * The reason : due to multiple failed login attempts
 
-  * The resolve : Please contact support for assistance.
+  * The resolve : please contact support for assistance.
 
   ### 
