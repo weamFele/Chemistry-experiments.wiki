@@ -6,7 +6,7 @@ To utilize the platform's features and services, you need to either create a new
 
 # Prerequisites
 
- *You need to have either a student status or a faculty position in order to acquire a university email and your own ID.
+ * You need to have either a student status or a faculty position in order to acquire a university email and your own ID.
 
 # Steps
 
