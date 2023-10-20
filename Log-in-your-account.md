@@ -44,6 +44,9 @@ To utilize the platform's features and services, you need to either create a new
 
  Example of filling out your information
 
+<video width="320" height="240" controls>
+  <source src="[video.mov](https://github.com/weamFele/Chemistry-experiments/assets/119811267/2a2bb8d4-857c-495f-905c-d71232381ca3)" type="video/mp4">
+</video>
 
 
 
