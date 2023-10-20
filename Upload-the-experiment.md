@@ -6,6 +6,9 @@ This page will show you how to upload the experiment and save it or send it.
 
 # Prerequisites
 
+* Registered account.
+* Check the size of your device
+* Reliable internet connection.
  
 # Steps
 
@@ -13,13 +16,13 @@ This page will show you how to upload the experiment and save it or send it.
 
 2. Click **UPLOAD**
 
-3. Choose Send or edit then save
+3. Choose **SEND** or **EDIT** then save
 
 
 
 # Result
 
-The experience will load on your device
+The experience will load on your device.
 
 # Example
 
