@@ -4,17 +4,17 @@
 
 | **The tasks** |
 |---------------|
-| [Log in your account.](https://github.com/weamFele/Chemistry-experiments/wiki/Log-in-your-account) |
-| [page of view.](https://github.com/weamFele/Chemistry-experiments/wiki/View) |
-| [Upload the experiment.](https://github.com/weamFele/Chemistry-experiments/wiki/Upload-the-experiment) |
+| [Login your account](https://github.com/weamFele/Chemistry-experiments/wiki/Log-in-your-account) |
+| [View page](https://github.com/weamFele/Chemistry-experiments/wiki/View) |
+| [Upload the experiment](https://github.com/weamFele/Chemistry-experiments/wiki/Upload-the-experiment) |
 | [Update the experiment](https://github.com/weamFele/Chemistry-experiments/wiki/Update-the-experiment) |
-| [Experiment.](https://github.com/weamFele/Chemistry-experiments/wiki/Experiment) |
-| [Add an Experiment.](https://github.com/weamFele/Chemistry-experiments/wiki/Add-an-experiment) |
-| [Delete an Experiment.](https://github.com/weamFele/Chemistry-experiments/wiki/Delete-an-experiment) |
-| [Search for an Experiment.](https://github.com/weamFele/Chemistry-experiments/wiki/Search-for-an-experiment) |
-| [Periodic Table.](https://github.com/weamFele/Chemistry-experiments/wiki/Periodic-Table) |
-| [Safety & Security.](https://github.com/weamFele/Chemistry-experiments/wiki/Safety-&-Security) |
-| [Chemical Hazard.](https://github.com/weamFele/Chemistry-experiments/wiki/Chemical-Hazard) |
+| [Experiment](https://github.com/weamFele/Chemistry-experiments/wiki/Experiment) |
+| [Add an Experiment](https://github.com/weamFele/Chemistry-experiments/wiki/Add-an-experiment) |
+| [Delete an Experiment](https://github.com/weamFele/Chemistry-experiments/wiki/Delete-an-experiment) |
+| [Search for an Experiment](https://github.com/weamFele/Chemistry-experiments/wiki/Search-for-an-experiment) |
+| [Periodic Table](https://github.com/weamFele/Chemistry-experiments/wiki/Periodic-Table) |
+| [Safety & Security](https://github.com/weamFele/Chemistry-experiments/wiki/Safety-&-Security) |
+| [Chemical Hazard](https://github.com/weamFele/Chemistry-experiments/wiki/Chemical-Hazard) |
 
 
 
