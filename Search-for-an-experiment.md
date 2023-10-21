@@ -1,27 +1,32 @@
-### Summary
+# Summary
+
   The search feature allows users to input their queries and receive instant results. By utilizing this feature, you can easily find the information 
   or content you are looking for. 
-###  Prerequisites
-  You need to create an account first to be able to use the feature
 
-  [Click How to Log in your account](https://github.com/weamFele/Chemistry-experiments/wiki/1.-Log-in-your-account#how-to-log-in-your-account)
+#  Prerequisites
 
-### Steps
+  You need to create an account first to be able to use the feature.
+
+  [Click How to Log in your account](https://github.com/weamFele/Chemistry-experiments/wiki/1.-Log-in-your-account#how-to-log-in-your-account) .
+
+# Steps
+
   1. Open the app
 
-  2. Click at the top of the page in the rectangle labeled "Search"
+  2. Click at the top of the page in the rectangle labeled "**Search**".
 
-  3. Please type the topic you would like to search for 
+  3. Please type the topic you would like to search for .
 
-  4. Click Enter
+  4. Click Enter.
   
-### Result
-  The page or feature you were looking for will appear in front of you
+# Result
 
-### Example
+  The page or feature you were looking for will appear in front of you.
 
- You want to search the" PERIODIC TABLE " 
+# Example
 
- 1. Click SEARCH
+ You want to search the" **PERIODIC TABLE** " 
 
- 2. Write the PERIODIC TABLE 
+ 1. Click SEARCH .
+
+ 2. Write the **PERIODIC TABLE** .
