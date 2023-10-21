@@ -41,4 +41,10 @@ You can delete the experiments in two ways:
 <img src= "https://github.com/weamFele/Chemistry-experiments/assets/119811267/7feb9da2-c7d8-41ef-9ac6-519915086560" width = "300" height="500">
 
 
+***
 
+🔙 [GO BACK](https://github.com/weamFele/Chemistry-experiments/wiki/Application-tasks)
+
+> [!NOTE]
+> :email:[Contact us](mailto:ChemicalVirtualLab@gmail.com)
+> :question:[FAQ](https://github.com/weamFele/Chemistry-experiments/wiki/FAQ)
