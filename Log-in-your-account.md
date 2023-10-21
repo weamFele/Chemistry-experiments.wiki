@@ -10,9 +10,9 @@ To utilize the platform's features and services, you need to either create a new
 
 # Steps
 
- 1. Open the app
+ 1. Open the app.
 
- 2. On the first page, you will see two fields
+ 2. On the first page, you will see two fields:
 
     * **SIGN IN**
 
@@ -43,12 +43,12 @@ To utilize the platform's features and services, you need to either create a new
 
 # Example
 
-* Follow the steps to sign up.
+* Follow the steps to sign up:
 
 > [](https://github.com/weamFele/Chemistry-experiments/assets/119811267/2a2bb8d4-857c-495f-905c-d71232381ca3)
 
 
-* Follow the steps to sign in.
+* Follow the steps to sign in:
 
 > [](https://github.com/weamFele/Chemistry-experiments/assets/119811267/c0bddc8e-01ff-47a8-a6ba-5e4415a2581f)
 
