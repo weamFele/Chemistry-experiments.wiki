@@ -18,7 +18,7 @@ There are nine chemical hazards that are commonly found in the workplace.
 
 # Steps  
 
-From the view feature, click **CHEMICAL HAZARD**:
+From the view page, click **CHEMICAL HAZARD**:
 
 <img src= "https://github.com/JouryDome/TechnicalWriterJoury/assets/120260063/854fa591-4da0-45a5-97fa-b584d4e475d5" width = "200" height="300">
 
