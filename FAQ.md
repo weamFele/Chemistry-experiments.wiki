@@ -1,3 +1,6 @@
+# Summary
+On this page, we will answer to common questions.
+
 ### What is the purpose of this app?
 
 * If you want to conduct an experiment in a virtual laboratory simulation, especially experiments that involve harmful substances or substances not 
@@ -17,7 +20,7 @@
 * The application supports the English language only.
 
 ### How do I contact customer support for assistance?
-* You can contact us by our email, click to [contact us](ChemicalVirtualLab@gmail.com) .
+* You can contact us by our email, click to [contact us](ChemicalVirtualLab@gmail.com).
 
 ***
 
