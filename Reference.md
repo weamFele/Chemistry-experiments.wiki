@@ -116,7 +116,7 @@ From the [view page](https://github.com/weamFele/Chemistry-experiments/wiki/Refe
 
 ***
 
-🔙 [GO BACK](https://github.com/weamFele/Chemistry-experiments/wiki#table-of-content))
+🔙 [GO BACK](https://github.com/weamFele/Chemistry-experiments/wiki#table-of-content)
 
 > [!NOTE]
 > :email:[Contact us](mailto:ChemicalVirtualLab@gmail.com)
