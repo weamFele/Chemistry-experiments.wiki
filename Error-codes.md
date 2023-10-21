@@ -1,5 +1,7 @@
 
  Learn more about error codes and how to resolve them.
+# Incorrect username or password
+For the error **Incorrect username or password**, double check that you have entered the correct login credentials. If you are sure they are correct, try resetting your password or contacting customer support for assistance.
 
   
 
