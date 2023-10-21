@@ -29,5 +29,12 @@ The features of the app:
  
 Here is an example of a list of **CHEMICAL HAZARD** :
 
-<img src= "https://github.com/weamFelemban/Chemistry-experiments/assets/119811267/e5337b89-dfc4-4c94-9d5f-946f69125d30" width = "300" height="400">
+<img src= "https://github.com/weamFelemban/Chemistry-experiments/assets/119811267/e5337b89-dfc4-4c94-9d5f-946f69125d30" width = "300" height="500">
 
+***
+
+🔙 [BACK PAGE](https://github.com/weamFele/Chemistry-experiments/wiki)
+
+> [!NOTE]
+> :email:[Contact us](mailto:ChemicalVirtualLab@gmail.com)
+> :question:[FAQ](https://github.com/weamFele/Chemistry-experiments/wiki/FAQ)
