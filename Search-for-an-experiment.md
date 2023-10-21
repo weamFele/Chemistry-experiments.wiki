@@ -10,21 +10,16 @@ Before using this page, you must create an account. If you haven't done so alrea
 
 # Steps
 
- 1. Open the app.
-
+1. Open the app.
 2. Click on the "**Search**" rectangle at the top of the page.
-
 3. Type the topic you want to search for.
-
 4. Hit "Enter."
 
   
 # Result
-
  The page you were searching for will appear.
 
 # Example
-
  Let's say you want to search for the periodic table:
 
 1. Click on **SEARCH**.
