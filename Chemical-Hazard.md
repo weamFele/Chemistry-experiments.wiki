@@ -13,12 +13,12 @@ There are nine chemical hazards that are commonly found in the workplace.
 | 5 |  Flame over a circle: under certain conditions or exposure to other chemicals or elements, it can cause severe physical hazards such as fires or explosions. |
 | 6 |  A gas cylinder: pertains to gases that are stored under pressure and may explode if heated or refrigerated, which may cause burns or injury. |
 | 7 | Exploding bombs: pertain to chemicals that may explode or can cause a mass explosion. |
-| 8 | Emvironmental Hazard: It refers to chemicals that can cause lasting damage to the environment.  |
+| 8 | Environmental Hazard: It refers to chemicals that can cause lasting damage to the environment.  |
 | 9 | Corrosion: refers to chemicals that can cause severe skin burns and damage to tissue once contacted.  |   
 
 # Steps  
 
-From the view page, click **CHEMICAL HAZARD**:
+From the [View page](https://github.com/weamFele/Chemistry-experiments/wiki/View-page), click **CHEMICAL HAZARD**:
 
 <img src= "https://github.com/JouryDome/TechnicalWriterJoury/assets/120260063/854fa591-4da0-45a5-97fa-b584d4e475d5" width = "200" height="300">
 
