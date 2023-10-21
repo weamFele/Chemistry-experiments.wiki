@@ -10,7 +10,7 @@
 |  app        |  is short for "application"  |
 |  easy-to-use reference |  refer to a source or image that can be used for easy access and retrieval |
 |  FAQ        | frequently asked question  |
-|  ---        |  ---            |
+
 
 
 
