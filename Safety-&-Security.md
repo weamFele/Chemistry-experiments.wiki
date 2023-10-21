@@ -17,4 +17,10 @@ From the view feature, click **SAFETY&SECURITY**:
 
 <img src= "https://github.com/JouryDome/TechnicalWriterJoury/assets/120260063/4317ebda-7613-4aa9-a371-45d924207f5b" width = "200" height="300">  
 
-       
+***
+
+🔙 [GO BACK](https://github.com/weamFele/Chemistry-experiments/wiki/Application-tasks)
+
+> [!NOTE]
+> :email:[Contact us](mailto:ChemicalVirtualLab@gmail.com)
+> :question:[FAQ](https://github.com/weamFele/Chemistry-experiments/wiki/FAQ)       
