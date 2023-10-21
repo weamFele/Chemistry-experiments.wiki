@@ -40,7 +40,8 @@ You can delete the experiments in two ways:
 
 <img src= "https://github.com/weamFele/Chemistry-experiments/assets/119811267/7feb9da2-c7d8-41ef-9ac6-519915086560" width = "300" height="500">
 
-Through these steps, delete the experiment.
+Through these steps, you can delete the experiment.
+
 
 
 
