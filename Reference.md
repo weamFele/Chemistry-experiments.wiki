@@ -85,7 +85,7 @@ This graph explains how to delete the experiment.
  You want to search the periodic table:
  1. Click **SEARCH**.
 
-> <img src= "https://github.com/weamFele/Chemistry-experiments/assets/121955060/20eac0c7-8ac8-4d2f-8418-3b6ae02f6199" width = "200" height="50">
+> <img src= "https://github.com/weamFele/Chemistry-experiments/assets/119811267/e319d9c8-c523-44df-9103-6adf73dfaeed" width = "350" height="50">
 
  2. Write **PERIODIC TABLE**.
 
