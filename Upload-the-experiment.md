@@ -1,33 +1,26 @@
-
 # Summary
-
-This page will show you how to upload the experiment and save it or send it.
-
+This page provides instructions on how to upload and save or send an experiment.
 
 # Prerequisites
 
-* This step is only allowed for a student.
-* Check the size of your device.
- 
+* Only students are allowed to perform this step.
+* Make sure to check the size of your device.
+
 # Steps
 
 1. Go to the home page.
-
 2. Click **UPLOAD**.
-
 3. Choose **SEND** or **EDIT** then save.
 
-
-
 # Result
-
-The experience will load on your device.
+The experiment will be successfully loaded onto your device
 
 # Example
 
 > <img src= "https://github.com/weamFele/Chemistry-experiments/assets/119811267/193668f2-486e-43cc-a0bd-41c0d88c16cb" width = "250" height="350"> 
 
-Through these steps, you will be able to upload the experiment.
+By following these steps, you will be able to upload the experiment.
+
 ***
 
 🔙 [GO BACK](https://github.com/weamFele/Chemistry-experiments/wiki/Application-tasks)
