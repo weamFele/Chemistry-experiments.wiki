@@ -6,16 +6,16 @@ In the workplace, there are nine common chemical hazards to be aware of.
 # Prerequisites  
 
 
-| 1 | Toxic: symbolises chemicals that, even at very low exposure, can cause irreversible changes or mutations to a person’s DNA, damage to health, or even fatality. |
+| 1 | Toxic: Symbolizes chemicals that, even with minimal exposure, can cause irreversible DNA mutations, health damage, or fatality. |
 | :-- | :-- |
-| 2 |  Health Hazard: This symbol shows a person with damage and pertains to chemicals that can cause serious and long-term negative impacts on health. | 
-| 3 | Flammable: The symbol for this is a flame, and it pertains to chemicals or highly flammable gases that may catch fire or ignite once exposed to air or other ignition sources or elements. |
-| 4 | Exclamation Mark: refers to chemicals that usually cause redness, rashes, or inflammation of the affected area. |
-| 5 |  Flame over a circle: under certain conditions or exposure to other chemicals or elements, it can cause severe physical hazards such as fires or explosions. |
-| 6 |  A gas cylinder: pertains to gases that are stored under pressure and may explode if heated or refrigerated, which may cause burns or injury. |
-| 7 | Exploding bombs: pertain to chemicals that may explode or can cause a mass explosion. |
-| 8 | Environmental Hazard: It refers to chemicals that can cause lasting damage to the environment.  |
-| 9 | Corrosion: refers to chemicals that can cause severe skin burns and damage to tissue once contacted.  |   
+| 2 |  Health Hazard: This symbol represents chemicals that can have severe and long-term health impacts. | 
+| 3 | Flammable: The flame symbol is used for chemicals or highly flammable gases that may ignite upon exposure to air or ignition sources. |
+| 4 | Exclamation Mark: Indicates chemicals that usually lead to redness, rashes, or inflammation. |
+| 5 |  Flame over a Circle: This symbol signifies chemicals that, under specific conditions, can pose physical hazards like fires or explosions. |
+| 6 | Gas Cylinder: Pertains to gases stored under pressure that might explode when exposed to heat or cold, potentially causing burns or injuries. |
+| 7 | Exploding Bombs: Relates to chemicals that could explode or lead to mass explosions. |
+| 8 | Environmental Hazard: Refers to chemicals that can cause lasting environmental damage.  |
+| 9 | Corrosion: Signifies chemicals that can inflict severe skin burns and tissue damage on contact.  |   
 
 # Steps  
 
