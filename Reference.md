@@ -13,8 +13,6 @@
 1. [Chemical Hazard](https://github.com/weamFele/Chemistry-experiments/wiki/Reference/_edit#chemical-hazard)
 
 
-
-
 ***
 
 
@@ -29,32 +27,83 @@
 
 > [](https://github.com/weamFele/Chemistry-experiments/assets/119811267/c0bddc8e-01ff-47a8-a6ba-5e4415a2581f)
 
+
 ### page of view
+* For the fauculty member:
+
+1. Go to the home page.
+
+1. Click on VIEW.   
+
+> <img src= "https://github.com/weamFele/Chemistry-experiments/assets/120260063/7860a2f8-ac26-4538-8707-fb8a694c6560" width = "250" height="350">  
+
+- For the student:
+
+1. Go to the home page.
+
+1. Click on VIEW.   
+
+> <img src= "https://github.com/weamFele/Chemistry-experiments/assets/120260063/6030e0fc-dbaa-452d-b8f0-3348d42fc811" width = "250" height="350">
+
 
 ### Upload the experiment
+> <img src= "https://github.com/weamFele/Chemistry-experiments/assets/119811267/193668f2-486e-43cc-a0bd-41c0d88c16cb" width = "250" height="350"> 
+Through these steps, you will be able to upload the experiment.
+
 
 ### Update the experiment
+> <img src= "https://github.com/weamFele/Chemistry-experiments/assets/119811267/0b075593-58c7-47a5-87ea-57a01c695fac" width = "250" height="350">
+Through these steps, you will be able to update an experiment.
+
 
 ### Experiment
+> <img src= "https://github.com/JouryDome/TechnicalWriterJoury/assets/120260063/bce1c89e-b830-4743-9ce9-bd9cdf0b36e8" width = "500" height="300">  
+
+This graphic is for deep understanding and simplify the experiment page.
 
 ### Add an Experiment
 
+> <img src= "https://github.com/weamFele/Chemistry-experiments/assets/119811267/6c876a5f-8045-43eb-be2a-59cbb27688ba" width = "250" height="350">
+Through these steps, you can add an experiment.
+
+
 ### Delete an Experiment
+> <img src= "https://github.com/weamFele/Chemistry-experiments/assets/119811267/7feb9da2-c7d8-41ef-9ac6-519915086560" width = "250" height="400">
+Through these steps, you can delete the experiment.
+
 
 ### Search for an Experiment
 
+ You want to search the periodic table:
+
+ 1. Click **SEARCH**.
+
+> <img src= "https://github.com/weamFele/Chemistry-experiments/assets/121955060/20eac0c7-8ac8-4d2f-8418-3b6ae02f6199" width = "200" height="50">
+
+ 2. Write **PERIODIC TABLE**.
+
+
 ### Periodic Table
+
+The periodic table of elements classifies chemical elements, aiding in understanding the types of elements you encounter in your workspace.
+* From the view page, click **PERIODIC TABLE**:
+> <img src= "https://github.com/JouryDome/TechnicalWriterJoury/assets/120260063/fbdb7ea8-f6f1-4c49-96af-005157a924ec" width = "250" height="350"> 
 
 ### Safety & Security
 
+From the view feature, click **SAFETY&SECURITY**:
+> <img src= "https://github.com/JouryDome/TechnicalWriterJoury/assets/120260063/4bb60871-edcc-4229-9064-4ff4ad0e1b26" width = "250" height="350">      
+
 ### Chemical Hazard
+From the view page, click **CHEMICAL HAZARD**:
+> <img src= "https://github.com/JouryDome/TechnicalWriterJoury/assets/120260063/854fa591-4da0-45a5-97fa-b584d4e475d5" width = "200" height="300">
 
 
 
 
 ***
 
-🔙 [GO BACK](https://github.com/weamFele/Chemistry-experiments/wiki)
+🔙 [GO BACK](https://github.com/weamFele/Chemistry-experiments/wiki#table-of-content))
 
 > [!NOTE]
 > :email:[Contact us](mailto:ChemicalVirtualLab@gmail.com)
