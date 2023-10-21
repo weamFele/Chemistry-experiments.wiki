@@ -15,12 +15,12 @@ There are three tasks that will assist you after your experiment if you notice s
 
 1. Click **UPDATE**.
 
-1. Choose UPDATE or [ADD](https://github.com/weamFele/Chemistry-experiments/wiki/Add-an-experiment) or EXPERIMENT SOLUTION or [DELETE](https://github.com/weamFele/Chemistry-experiments/wiki/Delete-the-Experiment). 
+1. Choose **UPDATE** or [**ADD**](https://github.com/weamFele/Chemistry-experiments/wiki/Add-an-experiment) or **EXPERIMENT SOLUTION** or [**DELETE**](https://github.com/weamFele/Chemistry-experiments/wiki/Delete-the-Experiment). 
 
 # Result
 
 > <img src= "https://github.com/weamFele/Chemistry-experiments/assets/119811267/0b075593-58c7-47a5-87ea-57a01c695fac" width = "250" height="350">
-Through these steps, you Update an experiment.
+Through these steps, you will be able to update an experiment.
 
 ***
 
