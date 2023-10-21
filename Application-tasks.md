@@ -4,17 +4,17 @@
 
 | **The tasks** |
 |---------------|
-| [How to Log in your account.](https://github.com/weamFele/Chemistry-experiments/wiki/Log-in-your-account) |
-| [How to find the page of view.](https://github.com/weamFele/Chemistry-experiments/wiki/View) |
-| [How to Upload the experiment.](https://github.com/weamFele/Chemistry-experiments/wiki/Upload-the-experiment) |
-| [How to Update the experiment.](https://github.com/weamFele/Chemistry-experiments/wiki/Update-an-experiment) |
-| [How to find the page of Experiment.](https://github.com/weamFele/Chemistry-experiments/wiki/Experiment) |
-| [How to Add an Experiment.](https://github.com/weamFele/Chemistry-experiments/wiki/Add-an-experiment) |
-| [How to Delete an Experiment.](https://github.com/weamFele/Chemistry-experiments/wiki/Delete-an-experiment) |
-| [How to Search for an Experiment.](https://github.com/weamFele/Chemistry-experiments/wiki/Search-for-an-experiment) |
-| [How to find the page of Periodic Table.](https://github.com/weamFele/Chemistry-experiments/wiki/Periodic-Table) |
-| [How to find the page of Safety & Security.](https://github.com/weamFele/Chemistry-experiments/wiki/Safety-&-Security) |
-| [How to find the page of Chemical Hazard.](https://github.com/weamFele/Chemistry-experiments/wiki/Chemical-Hazard) |
+| [Log in your account.](https://github.com/weamFele/Chemistry-experiments/wiki/Log-in-your-account) |
+| [page of view.](https://github.com/weamFele/Chemistry-experiments/wiki/View) |
+| [Upload the experiment.](https://github.com/weamFele/Chemistry-experiments/wiki/Upload-the-experiment) |
+| [Update the experiment.](https://github.com/weamFele/Chemistry-experiments/wiki/Update-an-experiment) |
+| [Experiment.](https://github.com/weamFele/Chemistry-experiments/wiki/Experiment) |
+| [Add an Experiment.](https://github.com/weamFele/Chemistry-experiments/wiki/Add-an-experiment) |
+| [Delete an Experiment.](https://github.com/weamFele/Chemistry-experiments/wiki/Delete-an-experiment) |
+| [Search for an Experiment.](https://github.com/weamFele/Chemistry-experiments/wiki/Search-for-an-experiment) |
+| [Periodic Table.](https://github.com/weamFele/Chemistry-experiments/wiki/Periodic-Table) |
+| [Safety & Security.](https://github.com/weamFele/Chemistry-experiments/wiki/Safety-&-Security) |
+| [Chemical Hazard.](https://github.com/weamFele/Chemistry-experiments/wiki/Chemical-Hazard) |
 
 
 
