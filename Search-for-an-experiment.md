@@ -30,3 +30,11 @@
  1. Click SEARCH .
 
  2. Write the **PERIODIC TABLE** .
+
+***
+
+🔙 [GO BACK](https://github.com/weamFele/Chemistry-experiments/wiki/Application-tasks)
+
+> [!NOTE]
+> :email:[Contact us](mailto:ChemicalVirtualLab@gmail.com)
+> :question:[FAQ](https://github.com/weamFele/Chemistry-experiments/wiki/FAQ)
