@@ -9,7 +9,7 @@
 |  ---        |  ---            |
 |  app       |  is short for "application"           |
 |  ---        |  ---            |
-|  ---           |  ---            |
+|  FAQ        | frequently asked question  |
 |  ---        |  ---            |
 
 
