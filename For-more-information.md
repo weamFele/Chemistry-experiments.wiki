@@ -1,8 +1,8 @@
 
 
-* [Glossary](https://github.com/weamFele/Chemistry-experiments/wiki/Glossary) 
-* [FAQ](https://github.com/weamFele/Chemistry-experiments/wiki/FAQ) 
-* [Error codes](https://github.com/weamFele/Chemistry-experiments/wiki/Error-codes) 
+#### [Glossary](https://github.com/weamFele/Chemistry-experiments/wiki/Glossary) 
+#### [FAQ](https://github.com/weamFele/Chemistry-experiments/wiki/FAQ) 
+#### [Error codes](https://github.com/weamFele/Chemistry-experiments/wiki/Error-codes) 
  
 
 ***
