@@ -1,10 +1,9 @@
 # Summary 
   
-In the workplace, there are nine common chemical hazards to be aware of.
+In the workplace, it is important to be aware of nine common chemical hazards. 
 
 
 # Prerequisites  
-
 
 | 1 | Toxic: Symbolizes chemicals that, even with minimal exposure, can cause irreversible DNA mutations, health damage, or fatality. |
 | :-- | :-- |
