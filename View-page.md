@@ -11,14 +11,14 @@ The view page makes it easier for you to look through the four main tasks.
 1. Go to the home page.
 1. Click on **VIEW**.   
 
-<img src= "https://github.com/weamFele/Chemistry-experiments/assets/120260063/7860a2f8-ac26-4538-8707-fb8a694c6560" width = "250" height="350">  
+> <img src= "https://github.com/weamFele/Chemistry-experiments/assets/120260063/7860a2f8-ac26-4538-8707-fb8a694c6560" width = "250" height="350">  
 
 * For Students:
 
 1. Go to the home page.
 1. Click on **VIEW**.   
 
-<img src= "https://github.com/weamFele/Chemistry-experiments/assets/120260063/6030e0fc-dbaa-452d-b8f0-3348d42fc811" width = "250" height="350">  
+> <img src= "https://github.com/weamFele/Chemistry-experiments/assets/120260063/6030e0fc-dbaa-452d-b8f0-3348d42fc811" width = "250" height="350">  
      
 # Result
 
