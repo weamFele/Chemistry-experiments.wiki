@@ -25,7 +25,7 @@
 
 # Example
 
- You want to search the periodic table
+ You want to search the periodic table:
 
  1. Click SEARCH .
 
