@@ -20,7 +20,7 @@ The periodic table is important because it is organised to provide a great deal 
 
 # Result
 
-* The periodic table page will appear
+* The periodic table page will appear.
 
 <img src= "https://github.com/JouryDome/TechnicalWriterJoury/assets/120260063/64551b7f-4d3f-4886-99d5-6298b0c5c70a" width = "200" height="300"> 
 
