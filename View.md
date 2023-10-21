@@ -1,18 +1,34 @@
 
 # Summary
 
-The view feature makes it easier for you to look through the four main tasks.
+The view feature makes it easier for you to look through the four main tasks.  
 
-# Detailed Overview
+# Prerequisites 
 
-It will allow you to confirm what you need to be sure about.     
+It is required that you have already **SIGN IN** or **SIGN UP**.
 
+# Steps 
+
+* For the fauculty member:
+
+1. Go to the home page.
+
+1. Click on **VIEW**.   
+
+<img src= "https://github.com/weamFele/Chemistry-experiments/assets/120260063/7860a2f8-ac26-4538-8707-fb8a694c6560" width = "150" height="200">  
+
+  
+- For the student:
+
+1. Go to the home page.
+
+1. Click on **VIEW**.   
+
+<img src= "https://github.com/weamFele/Chemistry-experiments/assets/120260063/6030e0fc-dbaa-452d-b8f0-3348d42fc811" width = "150" height="200">  
+     
+# Result
 
 <img src= "https://github.com/JouryDome/TechnicalWriterJoury/assets/120260063/c53127e3-6692-48ad-bfc6-871415d9c7f8)" width = "150" height="200">  
-
-# Example  
-
-If you want to know the types of chemical reactions that a particular element is likely to participate in, all you need to do is click on the periodic table, which will help you predict them.
  
 ***
 
