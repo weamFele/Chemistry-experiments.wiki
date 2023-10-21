@@ -19,9 +19,12 @@ To resolve a session timeout error, simply log in again with your username and p
 If you encounter a server error, try refreshing the page or deleting the cookies and cache from your browser before trying to log in again. 
 
 ### You do not have permission to access this account
-If you do not have permission to access an account, make sure you are using the correct login credentials and that you have been granted access by the account owner.
+If you do not have permission to access an account, make sure you are using the correct login credentials and that you have been granted access by the account owner.  
 
 
+  
+
+> [!IMPORTANT]
 For assistance or if there is an issue with your account and if the problem continues, please  [contact us](mailto:ChemicalVirtualLab@gmail.com) .
 
 
