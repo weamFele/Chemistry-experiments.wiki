@@ -2,11 +2,11 @@
 
 # Summary
 
-To utilize the platform's features and services, you need to either create a new account (**SIGN UP**) or (**SIGN IN**) if you already have one.
+To utilise the platform's pages and services, you need to either create a new account (**SIGN UP**) or (**SIGN IN**) if you already have one.  
 
 # Prerequisites
 
- * You need to have either a student status or a faculty position in order to acquire a university email and your own ID.
+ * You need to have either a student status or a faculty member in order to acquire a university email and your own ID.
 
 # Steps
 
