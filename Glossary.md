@@ -5,10 +5,10 @@
 
 # Meaning of terms:
 
-|   The terms     |  The meaning|
+|   The terms |  The meaning|
 |  ---        |  ---            |
-|  app       |  is short for "application"           |
-|  ---        |  ---            |
+|  app        |  is short for "application"  |
+|             |  ---            |
 |  FAQ        | frequently asked question  |
 |  ---        |  ---            |
 
