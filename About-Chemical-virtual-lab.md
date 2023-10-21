@@ -36,7 +36,7 @@ Here is an example of a list of **CHEMICAL HAZARD** :
 
 ***
 
-🔙 [BACK PAGE](https://github.com/weamFele/Chemistry-experiments/wiki)
+🔙 [GO BACK](https://github.com/weamFele/Chemistry-experiments/wiki)
 
 > [!NOTE]
 > :email:[Contact us](mailto:ChemicalVirtualLab@gmail.com)
