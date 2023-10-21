@@ -2,24 +2,24 @@
  Learn more about error codes and how to resolve them.
 
 ### Incorrect username or password
-For the error **Incorrect username or password**, verify again that the login information you entered is correct. If you are certain they are exact, try resetting your password again.    
+- For the error **Incorrect username or password**, verify again that the login information you entered is correct. If you are certain they are exact, try resetting your password again.    
 
 
 ### Account does not exist 
-If you receive the error **Account does not exist**, make sure you have entered the correct account information.
+- If you receive the error **Account does not exist**, make sure you have entered the correct account information.
 
 
 ### Your account has been locked due to multiple failed login attempts
-If your account has been locked due to multiple failed login attempts, wait for a designated period of time before attempting to log in again.
+- If your account has been locked due to multiple failed login attempts, wait for a designated period of time before attempting to log in again.
 
 ### Session timed out, please log in again
-To resolve a session timeout error, simply log in again with your username and password.
+- To resolve a session timeout error, simply log in again with your username and password.
 
 ### Server error, please try again later
-If you encounter a server error, try refreshing the page or deleting the cookies and cache from your browser before trying to log in again. 
+- If you encounter a server error, try refreshing the page or deleting the cookies and cache from your browser before trying to log in again. 
 
 ### You do not have permission to access this account
-If you do not have permission to access an account, make sure you are using the correct login credentials and that you have been granted access by the account owner.  
+- If you do not have permission to access an account, make sure you are using the correct login credentials and that you have been granted access by the account owner.  
 
 
   
