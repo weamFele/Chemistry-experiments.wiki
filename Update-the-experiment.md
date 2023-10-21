@@ -6,6 +6,7 @@ There are three tasks that will assist you after your experiment if you notice s
 # Prerequisites  
 
 * This step is only allowed for a faculty member.
+
 * It is required that you have already created your experiment.
 
 # Steps  
