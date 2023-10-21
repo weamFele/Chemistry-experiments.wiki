@@ -21,7 +21,8 @@
 
 ***
 
-If you have any other questions, please do not hesitate to [contact us](ChemicalVirtualLab@gmail.com).
+> [!IMPORTANT]
+> If you have any other questions, please do not hesitate to [contact us](ChemicalVirtualLab@gmail.com).
 
 
 ***
