@@ -8,7 +8,7 @@ It’s important to follow lab safety rules to avoid accidents and be prepared i
 
 # Steps  
 
-From the view feature, click **SAFETY&SECURITY**:
+From the [View page](https://github.com/weamFele/Chemistry-experiments/wiki/View-page), click **SAFETY&SECURITY**:
 
 <img src= "https://github.com/JouryDome/TechnicalWriterJoury/assets/120260063/4bb60871-edcc-4229-9064-4ff4ad0e1b26" width = "250" height="350">      
 
