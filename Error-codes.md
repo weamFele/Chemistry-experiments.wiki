@@ -22,7 +22,7 @@ If you encounter a server error, try refreshing the page or deleting the cookies
 If you do not have permission to access an account, make sure you are using the correct login credentials and that you have been granted access by the account owner.
 
 
-For assistance or if there is an issue with your account and if the problem continues, please  [contact us](mailto:ChemicalVirtualLab@gmail.com).
+For assistance or if there is an issue with your account and if the problem continues, please  [contact us](mailto:ChemicalVirtualLab@gmail.com) .
 
 
   
