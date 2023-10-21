@@ -27,3 +27,10 @@ From the view feature, click **PERIODIC TABLE**:
 
 <img src= "https://github.com/weamFele/Chemistry-experiments/assets/120260063/c2b4c96b-b226-4f67-b0c1-fead8d8af520" width = "250" height="350"> 
 
+***
+
+🔙 [GO BACK](https://github.com/weamFele/Chemistry-experiments/wiki/Application-tasks)
+
+> [!NOTE]
+> :email:[Contact us](mailto:ChemicalVirtualLab@gmail.com)
+> :question:[FAQ](https://github.com/weamFele/Chemistry-experiments/wiki/FAQ)
