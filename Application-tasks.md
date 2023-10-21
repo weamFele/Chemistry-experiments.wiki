@@ -7,7 +7,7 @@
 | [Log in your account.](https://github.com/weamFele/Chemistry-experiments/wiki/Log-in-your-account) |
 | [page of view.](https://github.com/weamFele/Chemistry-experiments/wiki/View) |
 | [Upload the experiment.](https://github.com/weamFele/Chemistry-experiments/wiki/Upload-the-experiment) |
-| [Update the experiment](https://github.com/weamFele/Chemistry-experiments/wiki/Update-the-experiment)) |
+| [Update the experiment](https://github.com/weamFele/Chemistry-experiments/wiki/Update-the-experiment) |
 | [Experiment.](https://github.com/weamFele/Chemistry-experiments/wiki/Experiment) |
 | [Add an Experiment.](https://github.com/weamFele/Chemistry-experiments/wiki/Add-an-experiment) |
 | [Delete an Experiment.](https://github.com/weamFele/Chemistry-experiments/wiki/Delete-an-experiment) |
