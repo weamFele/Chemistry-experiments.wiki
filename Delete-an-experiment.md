@@ -1,16 +1,14 @@
 # Summary
 
-This page will show you how to delete the experiment.
-
+This page provides instructions on how to delete an experiment.
 
 # Prerequisites
 
-* This step is only allowed for a faculty member.
-
+* Only faculty members are allowed to perform this step.
 
 # Steps
 
-You can delete the experiments in two ways:
+There are two ways to delete experiments: 
 
 ## First way:
 
@@ -29,14 +27,13 @@ You can delete the experiments in two ways:
 
 # Result
 
-The experiment will be deleted from the app.
-
+The experiment will be successfully deleted from the app. 
 
 # Example
 
 > <img src= "https://github.com/weamFele/Chemistry-experiments/assets/119811267/7feb9da2-c7d8-41ef-9ac6-519915086560" width = "300" height="500">
 
-Through these steps, you can delete the experiment.
+By following these steps, you can easily delete an experiment.
 
 
 ***
