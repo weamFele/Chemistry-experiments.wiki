@@ -4,9 +4,11 @@
 This application is designed to facilitate experiments at Umm Al-Qura University, specifically experiments involving harmful substances that may not be readily available on campus. It provides a virtual lab simulation of the experiment, allowing students to safely conduct their experiments without the
 need for physical access to these substances.
  
-# Details overview 
+# Details Overview 
+
 
 This app allows you to : 
+
 * Have your own account.  
 * Add experiment.
 * Edit experiment. 
@@ -19,15 +21,17 @@ This app allows you to :
  
  
 The features of the app: 
+
 * Easy to use.  
 * User-friendly interface.  
 * Has an experiment table. 
 * Virtual reality simulator.  
 * Linked to University account.  
-* contain a Periodic Table.  
-* contain Safety and security information. 
+* Contain a Periodic Table.  
+* Contain Safety and security information. 
 * Has a list of Chemical hazards. 
  
+
 # Example 
  
 Here is an example of a list of **CHEMICAL HAZARD** :
