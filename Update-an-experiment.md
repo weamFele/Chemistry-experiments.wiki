@@ -21,3 +21,10 @@ There are three tasks that will assist you after your experiment if you notice s
 > <img src= "https://github.com/weamFele/Chemistry-experiments/assets/119811267/0b075593-58c7-47a5-87ea-57a01c695fac" width = "200" height="300">
 Through these steps, you Update an experiment.
 
+***
+
+🔙 [GO BACK](https://github.com/weamFele/Chemistry-experiments/wiki/Application-tasks)
+
+> [!NOTE]
+> :email:[Contact us](mailto:ChemicalVirtualLab@gmail.com)
+> :question:[FAQ](https://github.com/weamFele/Chemistry-experiments/wiki/FAQ)
