@@ -5,7 +5,7 @@
 
 | **The tasks** |
 |---------------|
-| [How to find the page of view.]() |
+| [How to find the page of view.](https://github.com/weamFele/Chemistry-experiments/wiki/View) |
 | [How to Log in your account.]() |
 | [How to Upload the experiment.]() |
 | [How to Update an experiment.]() |
