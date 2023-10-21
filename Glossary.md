@@ -4,10 +4,10 @@
 
 # Meaning of terms
 
-|   The terms |  The meaning|
+|   Terms |  Meaning |
 |  ---        |  ---            |
-|  app        |  is short for "application"  |
-|  easy-to-use reference |  refer to a source or image that can be used for easy access and retrieval |
+|  App        |  Is short for "Application"  |
+|  Easy-to-use reference |  Refer to a source or image that can be used for easy access and retrieval |
 |  FAQ        | frequently asked question  |
 
 **Please let me know if there's anything else I can assist you with!,** [Contact us.](mailto:ChemicalVirtualLab@gmail.com)
