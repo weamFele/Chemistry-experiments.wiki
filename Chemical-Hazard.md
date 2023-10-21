@@ -1,6 +1,7 @@
 # Summary 
   
-There are nine chemical hazards that are commonly found in the workplace.
+In the workplace, there are nine common chemical hazards to be aware of.
+
 
 # Prerequisites  
 
