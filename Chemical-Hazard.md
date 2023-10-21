@@ -2,7 +2,7 @@
   
 There are nine chemical hazards that are commonly found in the workplace.
 
-# prerequisites  
+# Prerequisites  
 
 
 | 1 | Toxic: symbolises chemicals that, even at very low exposure, can cause irreversible changes or mutations to a person’s DNA, damage to health, or even fatality. |
