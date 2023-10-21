@@ -11,7 +11,7 @@ The periodic table is important because it is organised to provide a great deal 
 
 # Steps
   
-* From the view page, click **PERIODIC TABLE**:
+* From the [View page](https://github.com/weamFele/Chemistry-experiments/wiki/View-page), click **PERIODIC TABLE**:
 
 <img src= "https://github.com/JouryDome/TechnicalWriterJoury/assets/120260063/fbdb7ea8-f6f1-4c49-96af-005157a924ec" width = "250" height="350"> 
 
