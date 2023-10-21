@@ -2,7 +2,7 @@
 
 # Summary
 
-To utilise the platform's pages and services, you need to either create a new account (**SIGN UP**) or (**SIGN IN**) if you already have one.  
+To use the platform's pages and services, you need to either create a new account (**SIGN UP**) or (**SIGN IN**) if you already have one.  
 
 # Prerequisites
 
