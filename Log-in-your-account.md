@@ -53,4 +53,10 @@ To utilize the platform's features and services, you need to either create a new
 > [](https://github.com/weamFele/Chemistry-experiments/assets/119811267/c0bddc8e-01ff-47a8-a6ba-5e4415a2581f)
 
 
+***
 
+🔙 [GO BACK](https://github.com/weamFele/Chemistry-experiments/wiki/Application-tasks)
+
+> [!NOTE]
+> :email:[Contact us](mailto:ChemicalVirtualLab@gmail.com)
+> :question:[FAQ](https://github.com/weamFele/Chemistry-experiments/wiki/FAQ)
