@@ -7,7 +7,7 @@
 |---------------|
 | [How to find the page of view.](https://github.com/weamFele/Chemistry-experiments/wiki/View) |
 | [How to Log in your account.](https://github.com/weamFele/Chemistry-experiments/wiki/Log-in-your-account) |
-| [How to Upload the experiment.]() |
+| [How to Upload the experiment.](https://github.com/weamFele/Chemistry-experiments/wiki/Upload-the-experiment) |
 | [How to Update an experiment.](https://github.com/weamFele/Chemistry-experiments/wiki/Update-an-experiment) |
 | [How to find the page of Experiment.](https://github.com/weamFele/Chemistry-experiments/wiki/Experiment) |
 | [How to Add an Experiment.](https://github.com/weamFele/Chemistry-experiments/wiki/Add-an-experiment) |
