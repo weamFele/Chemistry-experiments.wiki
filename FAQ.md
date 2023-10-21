@@ -1,23 +1,21 @@
 # Summary
-On this page, we will answer to common questions.
+On this page, we will answer common questions about our application.
 
 ### What is the purpose of this app?
 
-* If you want to conduct an experiment in a virtual laboratory simulation, especially experiments that involve harmful substances or substances not 
- easily available in a university laboratory.
+* If you want to conduct an experiment in a virtual laboratory simulation, especially experiments that involve harmful substances or substances not easily available in a university laboratory.
 
 ### What type of systems does our application support?
 
 * Mobile systems only.
 
-
 ### What does the application offer you?
 
-* [click here to see what the application allows you to do](https://github.com/weamFele/Chemistry-experiments/wiki/About-Chemical-virtual-lab#details-overview).
+* To see what our application allows you to do, [click here](https://github.com/weamFele/Chemistry-experiments/wiki/About-Chemical-virtual-lab#details-overview).
 
 ### What language does the application support?
 
-* The application supports the English language only.
+* Our application supports the English language only.
 
 ### How do I contact customer support for assistance?
 * You can contact us by our email, click to [contact us](ChemicalVirtualLab@gmail.com).
