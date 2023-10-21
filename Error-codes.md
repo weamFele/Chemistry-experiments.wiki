@@ -2,22 +2,27 @@
  Learn more about error codes and how to resolve them.
 
 ### Incorrect username or password
-* For the error **Incorrect username or password**, verify again that the login information you entered is correct. If you are certain they are exact, try resetting your password again or [contact us](mailto:ChemicalVirtualLab@gmail.com) for assistance.    
+For the error **Incorrect username or password**, verify again that the login information you entered is correct. If you are certain they are exact, try resetting your password again.    
 
 
 ### Account does not exist 
-* If you receive the error **Account does not exist**, make sure you have entered the correct account information. If you are certain it is correct, [contact us](mailto:ChemicalVirtualLab@gmail.com) to verify if there is an issue with your account.
+If you receive the error **Account does not exist**, make sure you have entered the correct account information.
 
 
-* ### Your account has been locked due to multiple failed login attempts
-If your account has been locked due to multiple failed login attempts, wait for a designated period of time before attempting to log in again. Alternatively, [contact us](mailto:ChemicalVirtualLab@gmail.com) for assistance in unlocking your account.
+### Your account has been locked due to multiple failed login attempts
+If your account has been locked due to multiple failed login attempts, wait for a designated period of time before attempting to log in again.
 
-### Your account has expired, please contact customer support
-* If your account has expired, find out why it has expired or [contact us](mailto:ChemicalVirtualLab@gmail.com) to renew it .
+### Session timed out, please log in again
+To resolve a session timeout error, simply log in again with your username and password.
 
 ### Server error, please try again later
-* If you encounter a server error, try refreshing the page or deleting the cookies and cache from your browser before trying to log in again. For assistance, [contact us](mailto:ChemicalVirtualLab@gmail.com) if the problem continues.
+If you encounter a server error, try refreshing the page or deleting the cookies and cache from your browser before trying to log in again. 
 
+### You do not have permission to access this account
+If you do not have permission to access an account, make sure you are using the correct login credentials and that you have been granted access by the account owner.
+
+
+For assistance or if there is an issue with your account and if the problem continues, please  [contact us](mailto:ChemicalVirtualLab@gmail.com).
 
 
   
