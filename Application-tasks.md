@@ -1,13 +1,22 @@
+**This page shows you all the tasks that the application allows you to do.**
 
-#### How to Add an Experiment.
 
-#### How to find the page of Chemical Hazard.
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
-#### How to Delete an Experiment.
+
+| The tasks|
+|---------------|
+#### How to Log in your account.
+
+| #### How to Add an Experiment.|
+| #### How to find the page of Chemical Hazard. |
+|#### How to Delete an Experiment.|
 
 #### How to find the page of Experiment.
 
-#### How to Log in your account.
 
 #### How to find the page of Periodic Table.
 
