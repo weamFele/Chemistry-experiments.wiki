@@ -13,44 +13,34 @@
 |  ---        |  ---            |
 
 
+<img src= "https://github.com/weamFele/Chemistry-experiments/assets/119811267/c6d79c1a-eae8-4939-9dca-ef919808fd5b" width = "30" height="30">
+
+<img src= "https://github.com/weamFele/Chemistry-experiments/assets/121955060/20eac0c7-8ac8-4d2f-8418-3b6ae02f6199" width = "200" height="50">
 
 
-"C:\Users\jamil\Downloads\msg687878879-11712.jpg"
-"C:\Users\jamil\Downloads\msg687878879-11714.jpg"
-"C:\Users\jamil\Downloads\msg687878879-11715.jpg"
-"C:\Users\jamil\Downloads\msg687878879-11717.jpg"
-"C:\Users\jamil\Downloads\msg687878879-11718.jpg"
-"C:\Users\jamil\Downloads\msg687878879-11719.jpg"
-"C:\Users\jamil\Downloads\msg687878879-11720.jpg"
-"C:\Users\jamil\Downloads\msg687878879-11721.jpg"
-"C:\Users\jamil\Downloads\msg687878879-11722.jpg"
-"C:\Users\jamil\Downloads\msg687878879-11723.jpg"
-"C:\Users\jamil\Downloads\msg687878879-11724.jpg"
-"C:\Users\jamil\Downloads\msg687878879-11725.jpg"
-"C:\Users\jamil\Downloads\msg687878879-11726.jpg"
-"C:\Users\jamil\Downloads\msg687878879-11727.jpg"
-"C:\Users\jamil\Downloads\msg687878879-11728.jpg"
-"C:\Users\jamil\Downloads\msg687878879-11713.jpg"
-"C:\Users\jamil\Downloads\msg687878879-11716.jpg"
+ <img src= "(https://github.com/weamFele/Chemistryexperiments/assets/1219550b5900d5-d73a-403b-9646-8bf893d5b398)" width = "200" height="50">   
 
-![msg687878879-11712](https://github.com/weamFele/Chemistry-experiments/assets/121955060/b9f2712c-e010-4666-ae61-039d0f2b5830)
 
+
+|>  <img src= "https://github.com/weamFele/Chemistry-experiments/assets/121955060/b9f2712c-e010-4666-ae61-039d0f2b5830" width = "200" height="50">|
 # The meaning of icons:
 
 | The icon     |  The explanation|
 |  ---        |  ---            |
-|  []()       |  ---            |
-|   []()       |  ---            |
-|   []()      |  ---            |
-|   []()      |  ---            |
-|   []()      |  ---            |
-|   []()      |  ---            |
-|   []()      |  ---            |
-|   []()      |  ---            |
-|   []()      |  ---            |
-|   []()      |  ---            |
-|   []()      |  ---            |
-|   []()      |  ---            |
-|   []()      |  ---            |
-|   []()      |  ---            |
-|   []()      |  ---            |
+|  >  <img src= "
+![msg687878879-11712](https://github.com/weamFele/Chemistry-experiments/assets/121955060/c8ed6ec1-b96f-4b90-96da-4212dc5c8588)" width = "200" height="50">     |  ---            | >  <img src= "
+![msg687878879-11712](https://github.com/weamFele/Chemistry-experiments/assets/121955060/c40ffc5e-a409-4146-bcd8-819fa6b44866)" width = "200" height="50">          |  ---            |
+|  >  <img src= "
+![image](https://github.com/weamFele/Chemistry-experiments/assets/121955060/20eac0c7-8ac8-4d2f-8418-3b6ae02f6199)" width = "200" height="50">       |  ---            |
+|  >  <img src= "" width = "200" height="50">       |  ---            |
+|  >  <img src= "" width = "200" height="50">        |  ---            |
+|  >  <img src= "" width = "200" height="50">      |  ---            |
+|  >  <img src= "" width = "200" height="50">        |  ---            |
+|  >  <img src= "" width = "200" height="50">         |  ---            |
+|  >  <img src= "" width = "200" height="50">        |  ---            |
+|  >  <img src= "" width = "200" height="50">       |  ---            |
+|  >  <img src= "" width = "200" height="50">       |  ---            |
+|  >  <img src= "" width = "200" height="50">      |  ---            |
+|  >  <img src= "" width = "200" height="50">       |  ---            |
+|   >  <img src= "" width = "200" height="50">        |  ---            |
+|    >  <img src= "" width = "200" height="50">       |  ---            |
