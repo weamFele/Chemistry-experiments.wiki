@@ -26,8 +26,8 @@ The experience will load on your device.
 # Example
 
 > <img src= "https://github.com/weamFele/Chemistry-experiments/assets/119811267/193668f2-486e-43cc-a0bd-41c0d88c16cb" width = "250" height="350"> 
-Through these steps, Upload the experiment.
 
+Through these steps, you will be able to upload the experiment.
 ***
 
 🔙 [GO BACK](https://github.com/weamFele/Chemistry-experiments/wiki/Application-tasks)
