@@ -26,13 +26,8 @@
 |<img src= "https://github.com/weamFele/Chemistry-experiments/blob/main/msg924318082-16417.jpg" width = "200" height="50">|   |
 |<img src= "https://github.com/weamFele/Chemistry-experiments/blob/main/msg924318082-16407.jpg" width = "200" height="50">          |         |
 |<img src= " " width = "200" height="50">          |         |   
-
-<img src= " " width = "200" height="50">
-
-<img src= " " width = "200" height="50">
-
-<img src= " " width = "200" height="50">
-
-<img src= " " width = "200" height="50">
-
-<img src= " " width = "200" height="50">
+|<img src= " " width = "200" height="50">|   |
+|<img src= " " width = "200" height="50">|       |
+|<img src= " " width = "200" height="50">|    |
+|<img src= " " width = "200" height="50">|     |
+|<img src= " " width = "200" height="50">|   |
