@@ -29,6 +29,8 @@
 
  1. Click SEARCH .
 
+<img src= "https://github.com/weamFele/Chemistry-experiments/assets/121955060/20eac0c7-8ac8-4d2f-8418-3b6ae02f6199" width = "200" height="50">
+
  2. Write the **PERIODIC TABLE** .
 
 ***
