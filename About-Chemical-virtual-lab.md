@@ -13,6 +13,8 @@ This app allows you to :
 * Delete experiment. 
 * Show the solution of the experiment. 
 * Search for experiment. 
+* Update an experiment.
+* Upload an experiment.
 * File storage.  
  
  
