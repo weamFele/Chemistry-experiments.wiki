@@ -1,7 +1,7 @@
 ## Quick link
 
 * Click to go to the task
-1. [Login to your account](https://github.com/weamFele/Chemistry-experiments/wiki/Reference#log-in-to-your-account)
+1. [Log in to your account](https://github.com/weamFele/Chemistry-experiments/wiki/Reference#log-in-to-your-account)
 1. [page of view](https://github.com/weamFele/Chemistry-experiments/wiki/Reference#page-of-view)
 1. [Upload the experiment](https://github.com/weamFele/Chemistry-experiments/wiki/Reference#upload-the-experiment)
 1. [Update the experiment](https://github.com/weamFele/Chemistry-experiments/wiki/Reference#update-the-experiment)
