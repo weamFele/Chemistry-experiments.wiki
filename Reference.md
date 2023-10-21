@@ -115,8 +115,6 @@ From the [view page](https://github.com/weamFele/Chemistry-experiments/wiki/Refe
 > <img src= "https://github.com/JouryDome/TechnicalWriterJoury/assets/120260063/854fa591-4da0-45a5-97fa-b584d4e475d5" width = "250" height="350">
 
 
-
-
 ***
 
 🔙 [GO BACK](https://github.com/weamFele/Chemistry-experiments/wiki#table-of-content)
