@@ -1,11 +1,11 @@
 # Summary
 
-  The search feature allows users to input their queries and receive instant results. By utilizing this feature, you can easily find the information 
+  The search page allows users to input their queries and receive instant results. By utilizing this page, you can easily find the information 
   or content you are looking for. 
 
 #  Prerequisites
 
-  You need to create an account first to be able to use the feature.
+  You need to create an account first to be able to use this page.
 
   [Click How to Log in your account](https://github.com/weamFele/Chemistry-experiments/wiki/1.-Log-in-your-account#how-to-log-in-your-account) .
 
@@ -21,7 +21,7 @@
   
 # Result
 
-  The page or feature you were looking for will appear in front of you.
+  The page you were looking for will appear in front of you.
 
 # Example
 
@@ -31,7 +31,7 @@
 
 <img src= "https://github.com/weamFele/Chemistry-experiments/assets/121955060/20eac0c7-8ac8-4d2f-8418-3b6ae02f6199" width = "200" height="50">
 
- 2. Write the **PERIODIC TABLE** .
+ 2. Write **PERIODIC TABLE** .
 
 ***
 
