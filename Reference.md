@@ -107,7 +107,7 @@ A chemical hazard is any substance, regardless of its form, that can potentially
 
 From the view page, click **CHEMICAL HAZARD**:
 
-> <img src= "https://github.com/JouryDome/TechnicalWriterJoury/assets/120260063/854fa591-4da0-45a5-97fa-b584d4e475d5" width = "200" height="300">
+> <img src= "https://github.com/JouryDome/TechnicalWriterJoury/assets/120260063/854fa591-4da0-45a5-97fa-b584d4e475d5" width = "250" height="350">
 
 
 
