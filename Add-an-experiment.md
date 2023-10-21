@@ -35,7 +35,7 @@ Through these steps, you can add an experiment.
 
 ***
 
-🔙 [BACK PAGE](https://github.com/weamFele/Chemistry-experiments/wiki/Application-tasks)
+🔙 [GO BACK](https://github.com/weamFele/Chemistry-experiments/wiki/Application-tasks)
 
 > [!NOTE]
 > :email:[Contact us](mailto:ChemicalVirtualLab@gmail.com)
