@@ -5,7 +5,7 @@
 | **The tasks** |
 |---------------|
 | [Login your account](https://github.com/weamFele/Chemistry-experiments/wiki/Log-in-your-account) |
-| [View page](https://github.com/weamFele/Chemistry-experiments/wiki/View) |
+| [View page](https://github.com/weamFele/Chemistry-experiments/wiki/View-page) |
 | [Upload the experiment](https://github.com/weamFele/Chemistry-experiments/wiki/Upload-the-experiment) |
 | [Update the experiment](https://github.com/weamFele/Chemistry-experiments/wiki/Update-the-experiment) |
 | [Experiment](https://github.com/weamFele/Chemistry-experiments/wiki/Experiment) |
