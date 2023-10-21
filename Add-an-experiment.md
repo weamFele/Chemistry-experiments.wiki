@@ -32,3 +32,11 @@ The experience will be added and saved in the section on experiments. You can go
 >  <img src= "https://github.com/weamFele/Chemistry-experiments/assets/119811267/6c876a5f-8045-43eb-be2a-59cbb27688ba" width = "250" height="350">
 Through these steps, you can add an experiment.
 
+
+***
+
+🔙 [BACK PAGE](https://github.com/weamFele/Chemistry-experiments/wiki/Application-tasks)
+
+> [!NOTE]
+> :email:[Contact us](mailto:ChemicalVirtualLab@gmail.com)
+> :question:[FAQ](https://github.com/weamFele/Chemistry-experiments/wiki/FAQ)
