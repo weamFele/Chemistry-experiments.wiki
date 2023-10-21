@@ -7,6 +7,7 @@ This page will show you how to delete the experiment.
 
 * This step is only allowed for a faculty member.
 
+
 # Steps
 
 You can delete the experiments in two ways:
