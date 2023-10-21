@@ -10,14 +10,14 @@
 
 ### What does the application offer you?
 
-* [click here to see what the application allows you to do.](https://github.com/weamFele/Chemistry-experiments/wiki/About-Chemical-virtual-lab#details-overview)
+* [click here to see what the application allows you to do](https://github.com/weamFele/Chemistry-experiments/wiki/About-Chemical-virtual-lab#details-overview).
 
 ### What language does the application support?
 
 * The application supports the English language only.
 
 ### How do I contact customer support for assistance?
-* You can contact us by our email, click to [contact us](ChemicalVirtualLab@gmail.com) 
+* You can contact us by our email, click to [contact us](ChemicalVirtualLab@gmail.com) .
 
 ***
 
