@@ -18,7 +18,7 @@ There are three tasks that will assist you after your experiment if you notice s
 
 # Result
 
-> <img src= "https://github.com/weamFele/Chemistry-experiments/assets/119811267/0b075593-58c7-47a5-87ea-57a01c695fac" width = "200" height="300">
+> <img src= "https://github.com/weamFele/Chemistry-experiments/assets/119811267/0b075593-58c7-47a5-87ea-57a01c695fac" width = "250" height="350">
 Through these steps, you Update an experiment.
 
 ***
