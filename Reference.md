@@ -1,6 +1,6 @@
 ## Quick link
 
-* Click to go to the page
+* Click to go to the page:
 1. [Log in to your account](https://github.com/weamFele/Chemistry-experiments/wiki/Reference#log-in-to-your-account)
 1. [page of view](https://github.com/weamFele/Chemistry-experiments/wiki/Reference#page-of-view)
 1. [Upload the experiment](https://github.com/weamFele/Chemistry-experiments/wiki/Reference#upload-the-experiment)
