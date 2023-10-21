@@ -1,4 +1,4 @@
-# Quick link
+## Quick link
 
 1. [Log in your account](https://github.com/weamFele/Chemistry-experiments/wiki/Reference#log-in-your-account)
 1. [page of view](https://github.com/weamFele/Chemistry-experiments/wiki/Reference#page-of-view)
@@ -55,28 +55,30 @@ Through these steps, you will be able to upload the experiment.
 There are three tasks to help you update or check the accuracy of your experiment afterward.
 
 > <img src= "https://github.com/weamFele/Chemistry-experiments/assets/119811267/0b075593-58c7-47a5-87ea-57a01c695fac" width = "250" height="350">
-Through these steps, you will be able to update an experiment.
+ Through these steps, you will be able to update an experiment.
 
 
 ### Experiment
+Experiments allow students and faculty members to work on the experiment, but faculty members have the ability to modify or remove the experiment.
 
 > <img src= "https://github.com/JouryDome/TechnicalWriterJoury/assets/120260063/bce1c89e-b830-4743-9ce9-bd9cdf0b36e8" width = "500" height="300">  
-This graphic is for deep understanding and simplify the experiment page.
+ This graphic is for deep understanding and simplify the experiment page.
 
 ### Add an Experiment
-As a new user of the chemistry experiment app, you can add and save experiments to continue as many as you want.
+This graph explains how to add the experiment.
 
 > <img src= "https://github.com/weamFele/Chemistry-experiments/assets/119811267/6c876a5f-8045-43eb-be2a-59cbb27688ba" width = "250" height="350">
-Through these steps, you can add an experiment.
+ Through these steps, you can add an experiment.
 
 
 ### Delete an Experiment
-
+This graph explains how to delete the experiment.
 > <img src= "https://github.com/weamFele/Chemistry-experiments/assets/119811267/7feb9da2-c7d8-41ef-9ac6-519915086560" width = "250" height="400">
-Through these steps, you can delete the experiment.
+ Through these steps, you can delete the experiment.
 
 
 ### Search for an Experiment
+ The search page lets you input queries and get instant results, making it easy to find what you need.
 
  You want to search the periodic table:
  1. Click **SEARCH**.
