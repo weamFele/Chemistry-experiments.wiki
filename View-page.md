@@ -1,5 +1,5 @@
 # Summary
-The view page makes it easier for you to look through the four main tasks.  
+ The view page makes it easier for you to look through the four main tasks.  
 
 # Prerequisites 
 * Before using the view page, make sure you have already **SIGN IN** or **SIGN UP**.
