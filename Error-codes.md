@@ -1,13 +1,13 @@
 
 # Summary
- Learn more about error codes and how to resolve them.
+Learn more about error codes and how to resolve them.
 
 ### Incorrect username or password
 * For the error **Incorrect username or password**, please verify again that the login information you entered is correct. If you are certain they are accurate, try resetting your password again.    
 
 
 ### Account does not exist 
-* If you receive the error **Account does not exist**, lease ensure that you have entered the correct account information.
+* If you receive the error **Account does not exist**, please ensure that you have entered the correct account information.
 
 
 ### Your account has been locked due to multiple failed login attempts
@@ -23,13 +23,9 @@
 * If you do not have permission to access an account, make sure you are using the correct login credentials and that you have been granted access by the account owner.  
 
 
-  
-
 > [!IMPORTANT]
 For assistance or if there is an issue with your account and if the problem continues, please  [contact us](mailto:ChemicalVirtualLab@gmail.com) .
 
-
-  
 
 ***
 
