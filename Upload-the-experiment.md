@@ -7,15 +7,15 @@ This page will show you how to upload the experiment and save it or send it.
 # Prerequisites
 
 * This step is only allowed for a student.
-* Check the size of your device
+* Check the size of your device.
  
 # Steps
 
-1. Go to the home page
+1. Go to the home page.
 
-2. Click **UPLOAD**
+2. Click **UPLOAD**.
 
-3. Choose **SEND** or **EDIT** then save
+3. Choose **SEND** or **EDIT** then save.
 
 
 
